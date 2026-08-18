@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IEZEN 隐私政策</title>
+<style>
+  :root { --bg:#0d0f14; --card:#161a22; --fg:#e8ecf4; --dim:#9aa3b2; --cyan:#22d3ee; --mag:#e879f9; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif;
+         line-height:1.75; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+  header { border-bottom:1px solid #2a3140; padding-bottom:18px; margin-bottom:24px; }
+  h1 { font-size:26px; margin:0 0 6px;
+       background:linear-gradient(90deg,var(--cyan),var(--mag));
+       -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .updated { color:var(--dim); font-size:13px; margin:0; }
+  h2 { font-size:18px; margin:28px 0 10px; color:var(--cyan); }
+  p, li { color:var(--fg); font-size:15px; }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  .card { background:var(--card); border:1px solid #2a3140; border-radius:14px; padding:16px 18px; margin:14px 0; }
+  .muted { color:var(--dim); font-size:13px; }
+  a { color:var(--cyan); }
+  footer { margin-top:40px; padding-top:18px; border-top:1px solid #2a3140; color:var(--dim); font-size:13px; }
+  code { background:#0a0c10; padding:2px 6px; border-radius:6px; color:var(--mag); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>IEZEN 隐私政策</h1>
+    <p class="updated">最后更新：2026 年 8 月 12 日</p>
+  </header>
+
+  <div class="card">
+    <p>IEZEN（以下简称「本应用」）是一款通过蓝牙（BLE）控制外接 EDC LED 矩阵硬件设备的工具类应用。
+    我们重视您的隐私。本政策说明本应用如何处理与您相关的数据。</p>
+  </div>
+
+  <h2>一、我们收集的信息</h2>
+  <p>本应用<strong>不要求注册账号</strong>，也<strong>不收集任何可识别个人身份的信息</strong>（如姓名、电话号码、电子邮件、精确地理位置等）。</p>
+  <ul>
+    <li><strong>蓝牙（BLE）数据</strong>：仅在您主动连接设备时用于与您的硬件通信，相关数据仅在本机处理，不会离开您的设备。</li>
+    <li><strong>使用统计</strong>：本应用不内置任何第三方分析或广告追踪 SDK，不会收集您的操作行为用于画像。</li>
+  </ul>
+
+  <h2>二、数据存储</h2>
+  <ul>
+    <li>您的偏好设置、灯效草稿、推牌计数等仅保存在<strong>设备本地的私有存储（UserDefaults）</strong>中。</li>
+    <li>本应用<strong>不运行后端服务器，也不进行任何形式的云同步或上传</strong>。重装应用或换新设备后，本地数据不会被保留或转移。</li>
+  </ul>
+
+  <h2>三、我们不会做的事</h2>
+  <ul>
+    <li>不会将您的任何数据上传至服务器；</li>
+    <li>不会向任何第三方出售、出租或共享您的数据；</li>
+    <li>不包含广告 SDK、不包含第三方分析/追踪 SDK、不使用广告标识符（IDFA）。</li>
+  </ul>
+
+  <h2>四、权限说明</h2>
+  <ul>
+    <li><strong>蓝牙</strong>：用于发现并控制您的 EDC LED 矩阵设备，是本应用核心功能所必需。您可随时在系统设置中关闭该权限。</li>
+  </ul>
+
+  <h2>五、儿童隐私</h2>
+  <p>本应用不含任何不适宜内容，适合所有年龄段使用。我们不会故意收集儿童的个人信息。</p>
+
+  <h2>六、联系我们</h2>
+  <p>如对本隐私政策有任何疑问，请通过以下方式联系我们：<br>
+  <code>jianglm@yizizn.com</code></p>
+
+  <h2>七、政策变更</h2>
+  <p>若本政策发生变更，我们将更新本页面顶部「最后更新」日期。重大变更将通过应用内提示或其他适当方式通知。</p>
+
+  <footer>
+    © 2026 IEZEN. 本隐私政策仅适用于 IEZEN iOS 应用。
+  </footer>
+</div>
+</body>
+</html>
